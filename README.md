@@ -1,6 +1,6 @@
 # La Cita — Game Jam Java II
 
-Novela visual en Java: sos un personaje en una cita con Alex. Según lo que elijas y/o lo que escribas la historia
+Novela visual en Java: sos un personaje en una cita con Alicia. Según lo que elijas y/o lo que escribas la historia
 termina en un final bueno, neutro o malo.
 
 Requiere JDK 11 o superior. Los fuentes están en UTF-8.
