@@ -101,4 +101,4 @@ Lectura: por caracteres, k=1 inventa palabras ininteligibles; k=2 y k=3 mezclan 
 
 ## 7. Integrantes
 
-Salas, María del Mar - Seyfarth, Alan - Ovalle, Iván - Limberti, Helena
+Salas, María del Mar - Seyfarth, Alan - Ovalle, Iván - Limberti, Helena - Monticelli, Guido
