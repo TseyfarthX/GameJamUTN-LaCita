@@ -1,6 +1,6 @@
 # Informe técnico — La Cita (Game Jam Java II)
 
-Equipo: Doki Doki  Fecha de entrega: 27 / 11 / 2026
+Equipo: Doki Doki    Fecha de entrega: 27 / 11 / 2026
 
 ## 1. El juego y para qué sirve cada estructura
 
@@ -12,7 +12,7 @@ Novela visual: una cita con Alicia que termina en final bueno, neutro o malo. Ca
 | **Árbol binario** (`ArbolBinario<Decision>`) | Árbol de decisión de finales: cada pregunta mira afinidad o tensión; izquierda = sí, derecha = no; las hojas son finales. La pantalla de fin muestra el camino recorrido. |
 | **ABB** | La tabla de Markov (clave: contexto) y el vocabulario del texto libre (clave: palabra). El ranking es un ABB de marcas: al pasar de 5 se elimina el menor con `ABB.eliminar`, y se muestra con el in-orden iterativo (Pila). |
 | **Trie** | Interpreta lo que escribe el jugador por coincidencia más larga ("me gusta tu sonrisa" vale 3 y gana sobre "me gusta", que vale 2). |
-| **Markov** de orden k | Genera lo que dice Alex tras cada decisión. Hay tres modelos (reacción positiva, neutra, negativa), según cómo le cayó lo que hiciste. |
+| **Markov** de orden k | Genera lo que dice Alicia tras cada decisión. Hay tres modelos (reacción positiva, neutra, negativa), según cómo le cayó lo que hiciste. |
 | **Lista** | Líneas de texto, opciones, recorrido de la partida, aristas de cada vértice, sucesores de Markov. |
 | **Pila** | Deshacer (historial de decisiones) y el in-orden iterativo del ABB. |
 | **Cola** | Las líneas de cada escena se muestran de a una sacándolas de una Cola (FIFO: se dicen en el orden en que se cargaron); recorrido por niveles del árbol y BFS del grafo. |
