@@ -1,0 +1,16 @@
+// Árbol de finales en pre-orden. P = pregunta (izq = sí, der = no), F = final, # = vacío
+P|afinidad|>=|8
+P|tension|<=|2
+F|final_bueno
+#
+#
+F|final_neutro
+#
+#
+P|afinidad|>=|3
+F|final_neutro
+#
+#
+F|final_malo
+#
+#

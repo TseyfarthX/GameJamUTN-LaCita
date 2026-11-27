@@ -1,0 +1,6 @@
+out/
+fuentes.txt
+*.class
+*.bak
+.idea/
+*.iml

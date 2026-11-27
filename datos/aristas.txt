@@ -1,0 +1,29 @@
+// Una arista por línea. Formato: A|origen|destino|peso|valor|texto de la opción
+A|inicio|saludo_calido|1|2|Saludar con un abrazo y una sonrisa
+A|inicio|saludo_formal|2|0|Saludar con un "hola" y darle la mano
+A|inicio|saludo_distante|3|-2|Sentarte sin decir nada, mirando el celular
+A|saludo_calido|charla|1|0|Pedir un café y empezar a charlar
+A|saludo_formal|charla|1|0|Pedir algo para tomar y empezar a charlar
+A|saludo_distante|charla|1|0|Guardar el celular y pedir algo para tomar
+A|charla|pasiones|1|2|Preguntarle qué cosas le apasionan
+A|charla|anecdota|1|1|Contarle una anécdota graciosa
+A|charla|trabajo|2|0|Hablar del trabajo
+A|pasiones|pedido|1|1|Escuchar con atención y hacerle más preguntas
+A|pasiones|pedido|2|0|Asentir y mirar la hora
+A|anecdota|pedido|1|1|Contar otra anécdota mientras llega la comida
+A|anecdota|pasiones|2|1|Cambiar de tema y preguntarle por sus pasiones
+A|trabajo|trabajo|1|0|Seguir hablando del trabajo
+A|trabajo|charla|1|0|Cambiar de tema
+A|trabajo|pedido|2|0|Cortar la charla y pedir algo para comer
+A|pedido|cumplido|1|1|Aprovechar para decirle algo lindo
+A|pedido|paseo|2|0|Proponer salir a caminar
+A|cumplido|paseo|1|0|Salir a caminar juntos
+A|paseo|despedida|1|2|Tomarle la mano
+A|paseo|despedida|1|0|Seguir caminando en silencio
+A|paseo|despedida|2|-2|Sacar el celular para revisar mensajes
+A|despedida|cierre|1|2|Proponer otra cita
+A|despedida|cierre|1|0|Decir "nos vemos" y saludar
+A|despedida|cierre|2|-3|Irte sin decir nada
+A|cierre|final_bueno|0|0|Ver cómo terminó todo
+A|cierre|final_neutro|0|0|Ver cómo terminó todo
+A|cierre|final_malo|0|0|Ver cómo terminó todo

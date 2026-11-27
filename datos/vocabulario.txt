@@ -1,0 +1,38 @@
+// Palabras y frases del jugador. Formato: palabra|valor (de -3 a 3), sin tildes
+lindo|1
+linda|1
+te quiero|3
+hermoso|2
+hermosa|2
+precioso|2
+preciosa|2
+genial|1
+increible|2
+divertido|1
+divertida|1
+simpatico|1
+simpatica|1
+gracias|1
+feliz|1
+contento|1
+contenta|1
+sonrisa|1
+encanta|2
+me gusta|2
+me gustas|3
+me gusta tu sonrisa|3
+me caes bien|2
+quiero verte|2
+aburrido|-2
+aburrida|-2
+me aburris|-2
+feo|-2
+fea|-2
+odio|-3
+pesado|-2
+pesada|-2
+tonto|-2
+tonta|-2
+horrible|-2
+no me importa|-3
+no me gustas|-3

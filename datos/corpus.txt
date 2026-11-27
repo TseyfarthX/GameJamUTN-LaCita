@@ -1,0 +1,33 @@
+// Frases para los modelos de Markov. Formato: POS|frase, NEU|frase o NEG|frase
+POS|Qué lindo lugar, vengo seguido por acá.
+POS|Me encanta charlar con vos, el tiempo pasa volando.
+POS|Ja, ja, me hiciste reír, no me lo esperaba.
+POS|La verdad que tenía muchas ganas de verte.
+POS|Me gusta mucho cómo sos, de verdad.
+POS|Contame más, me parece muy interesante todo lo que decís.
+POS|Qué buena idea, me encanta, vamos a probarlo.
+POS|Se me pasaron los nervios, estoy muy a gusto con vos.
+POS|Hace mucho que no me reía tanto con alguien.
+POS|Esta cita me está gustando más de lo que me esperaba.
+POS|Con vos todo es muy fácil, me gusta mucho charlar.
+POS|Tenés un humor que me encanta, seguí contando.
+NEU|Mm, interesante, no lo había pensado así.
+NEU|Ah, mirá vos, no sabía eso.
+NEU|Sí, puede ser, no sé bien qué pensar.
+NEU|Está bien, está bien, seguimos con otra cosa.
+NEU|Qué raro, nunca me había pasado algo así.
+NEU|Bueno, tampoco es para tanto, pero está bien.
+NEU|Mm, puede ser, no sé muy bien qué decir.
+NEU|Y bueno, así es la vida, qué le vamos a hacer.
+NEU|Ah, claro, tiene sentido lo que decís.
+NEU|El café está rico, pero la charla va despacio.
+NEG|Mm, no sé, esto no me gusta mucho.
+NEG|La verdad que esperaba otra cosa de esta cita.
+NEG|No tenía ganas de hablar de eso, perdón.
+NEG|Me parece que no estás prestando atención a lo que digo.
+NEG|Qué incómodo, no sé qué decir ahora.
+NEG|Bueno, mejor cambiemos de tema, esto se puso raro.
+NEG|Prefiero que no me hables así, la verdad.
+NEG|Siento que esta charla no va a ningún lado.
+NEG|Uf, no me esperaba eso de vos.
+NEG|Me está resultando incómodo todo esto.

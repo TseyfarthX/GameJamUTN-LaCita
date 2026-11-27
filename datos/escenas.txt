@@ -1,0 +1,17 @@
+// Escenas de la historia. Formato: S|id|tipo|fondo|titulo|valor|texto  (saltos de línea con \n)
+S|inicio|NORMAL|cafe|Llegada|0|Llegas al café unos minutos antes de la hora. Alicia ya está esperando en una mesa junto a la ventana y levanta la mano al verte.\nSe te acelera un poco el corazón. ¿Cómo la saludas?
+S|saludo_calido|NORMAL|cafe|Un buen comienzo|0|Alicia se ríe y te devuelve el abrazo.\n"Qué bueno que viniste, estaba con un poco de nervios."\nSe sientan y el mozo se acerca con el menú.
+S|saludo_formal|NORMAL|cafe|Un comienzo correcto|0|Alicia te estrecha la mano con una sonrisa algo tímida.\n"Hola, un gusto verte."\nSe sientan y el mozo se acerca con la carta.
+S|saludo_distante|NORMAL|cafe|Un comienzo frío|0|Te sentas sin decir nada, mirando el celular. Alicia te observa un momento y baja la vista.\nEl mozo se acerca con el menú y rompe el silencio incómodo.
+S|charla|NORMAL|cafe|La charla|0|Pasan unos minutos. Alicia revuelve el café y te mira, esperando que digas algo.\n¿De qué querés hablar?
+S|pasiones|NORMAL|cafe|Lo que le apasiona|0|A Alicia se le ilumina la cara y te cuenta con muchos detalles algo que ama hacer.\nHace mucho no escuchabas a alguien hablar con tanta pasión.
+S|anecdota|NORMAL|cafe|Una anécdota|0|Le contas una historia vergonzosa de tu infancia. Alicia se ríe tanto que se le caen las lágrimas.\n"Ay, no puedo más. Contame otra."
+S|trabajo|NORMAL|cafe|Hablando de trabajo|0|Le contás tu semana de trabajo: los mails, las reuniones, los plazos.\nAlicia escucha, pero se nota que la conversación se pone pesada.
+S|pedido|NORMAL|cafe|La mesa|0|El mozo trae unas medialunas para compartir. Alicia corta una a la mitad y te ofrece una parte.\nEl ambiente se siente más relajado.
+S|cumplido|LIBRE|cafe|Decile algo|0|Es tu momento. Alicia te mira esperando.\nEscribí un mensaje para Alicia (por ejemplo, un cumplido) y apretá ENTER.
+S|paseo|NORMAL|parque|El paseo|0|Caminan hasta una plaza cercana. Empieza a atardecer y el cielo se pone naranja.\nAlicia camina muy cerca tuyo. Sus manos casi se rozan.
+S|despedida|NORMAL|noche|La despedida|0|Se hace tarde. Llegan a la esquina donde cada uno toma un camino distinto.\nAlicia te mira y sonríe, esperando ver qué hacés.
+S|cierre|CIERRE|noche|Después de la cita|0|Volvés a casa pensando en todo lo que pasó esta tarde.\nSe te cruzan los momentos de la cita, uno por uno...
+S|final_bueno|FINAL|noche|Final bueno: una segunda cita|100|Tu celular vibra. Es un mensaje de Alicia: "Me encantó hoy. ¿Nos vemos otra vez este finde?"\nSonreís mirando la pantalla. Esto recién empieza.
+S|final_neutro|FINAL|noche|Final neutro: buenos amigos|50|Alicia te escribe: "La pasé bien, gracias por venir".\nFue una linda tarde, pero no hubo chispa. Quizás sean buenos amigos.
+S|final_malo|FINAL|noche|Final malo: silencio|0|Pasan los días y Alicia no te escribe. Mirás el chat una y otra vez.\nLa cita no salió como esperabas y ya no hay mensajes nuevos.
