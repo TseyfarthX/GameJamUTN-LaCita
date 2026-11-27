@@ -1,10 +1,10 @@
 # Informe técnico — La Cita (Game Jam Java II)
 
-Equipo: ______________________  Fecha de entrega: ____ / ____ / 2026
+Equipo: Doki Doki  Fecha de entrega: 27 / 11 / 2026
 
 ## 1. El juego y para qué sirve cada estructura
 
-Novela visual: una cita con Alex que termina en final bueno, neutro o malo. Cada estructura decide algo del juego; si se la saca, el juego cambia.
+Novela visual: una cita con Alicia que termina en final bueno, neutro o malo. Cada estructura decide algo del juego; si se la saca, el juego cambia.
 
 | Estructura | Qué decide en el juego |
 | --- | --- |
@@ -97,15 +97,13 @@ Lectura: por caracteres, k=1 inventa palabras ininteligibles; k=2 y k=3 mezclan 
 
 ## 6. Pruebas
 
-`pruebas.PruebaEstructuras`: 91 comprobaciones, incluidas árbol vacío, árbol de un nodo, grafo sin aristas, camino inexistente, Markov sin sucesores, trie sin coincidencias, archivos ausentes y dañados, y tres partidas completas que llegan a cada final. `verificador.PruebaMisEstructuras` pasa Lista, Pila y Cola por el verificador del kit.
+`pruebas.PruebaEstructuras`: 83 comprobaciones, incluidas árbol vacío, árbol de un nodo, grafo sin aristas, camino inexistente, Markov sin sucesores, trie sin coincidencias, archivos ausentes y dañados, y tres partidas completas que llegan a cada final. `verificador.PruebaMisEstructuras` pasa Lista, Pila y Cola por el verificador del kit.
 
 ## 7. Integrantes
 
-| Integrante | Paquetes que programó | Clases que puede explicar |
+| Integrantes |
 | --- | --- | --- |
-| ______________ | `arboles`, `tokens` | `ArbolBinario`, `ABB`, `Trie` |
-| ______________ | `grafos`, `persistencia` | `Grafo`, `PersistenciaArbol`, `ArchivoTexto` |
-| ______________ | `markov` | `ModeloMarkov`, `Transicion` |
-| ______________ | `juego.reglas`, `juego.pantallas`, `estructuras` | `Partida`, `Paso` y subclases, `ListaEnlazada`, `PilaEnlazada`, `ColaEnlazada` |
-
-(Completar con los nombres del equipo.)
+| Salas, María del Mar |
+| Seyfarth, Alan |
+| Ovalle, Iván |
+| Limberti, Helena |
