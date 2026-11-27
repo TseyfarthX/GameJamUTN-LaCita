@@ -90,7 +90,7 @@ Lectura: por caracteres, k=1 inventa palabras ininteligibles; k=2 y k=3 mezclan 
 - **Vocabulario:** si una palabra se repite en `vocabulario.txt` vale la primera. El total de un mensaje se limita a ±3 para que un solo mensaje no decida el final.
 - **Trie:** una coincidencia solo vale si termina en fin de palabra (`no` no se reconoce dentro de `nombre`). Lo no reconocido sale como token desconocido.
 - **Valor de afinidad negativo:** una opción con valor negativo también suma 1 de tensión. Volver a una escena que está en un ciclo suma 1 de tensión.
-- **Puntaje:** `afinidad·10 − tensión·5 − 5 por cada deshacer − 5 por cada intuición + bonus del final`, nunca menor que 0.
+- **Puntaje:** `afinidad·10 − tensión·5 − 5 por cada deshacer + bonus del final`, nunca menor que 0.
 - **`instanceof`:** solo dentro de `equals`. La lógica del juego usa polimorfismo: `Paso` es abstracta y `PasoNormal`, `PasoLibre`, `PasoCierre` y `PasoFinal` deciden qué opciones ofrecen y qué pasa al entrar. `Codec<T>` es una interfaz con dos implementaciones (`CodecTexto`, `CodecDecision`) y `Narrable` es otra interfaz propia.
 - **Excepciones propias:** `PartidaException`, `DatosInvalidosException`, `ErrorArchivo`, `EstructuraVaciaException`.
 - **Sin dependencias circulares:** `estructuras` ← `arboles`, `tokens`, `grafos`, `markov` ← `persistencia` ← `juego.reglas` ← `juego.pantallas` ← `juego.Main`. `persistencia` no conoce a `juego`: por eso recibe un `Codec<T>`.
